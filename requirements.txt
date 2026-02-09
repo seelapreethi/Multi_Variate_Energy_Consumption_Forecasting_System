@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+torch
+pytorch-lightning
+xgboost
+wandb
+optuna

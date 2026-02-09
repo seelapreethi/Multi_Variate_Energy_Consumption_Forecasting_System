@@ -1,0 +1,7 @@
+2026-02-09 13:54:51,353 - INFO - Training pipeline started
+2026-02-09 13:54:51,354 - INFO - Loading dataset
+2026-02-09 13:55:01,545 - INFO - Starting LSTM training
+2026-02-09 14:00:09,059 - INFO - LSTM model saved
+2026-02-09 14:00:09,061 - INFO - Training XGBoost baseline
+2026-02-09 14:00:10,008 - INFO - XGBoost model saved
+2026-02-09 14:00:10,038 - INFO - Training pipeline completed successfully

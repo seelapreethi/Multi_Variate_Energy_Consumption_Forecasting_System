@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  app:
+    build: .
+    container_name: ts_forecasting_app
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+      - ./logs:/app/logs
+    command: >
+      sh -c "
+      python src/preprocess.py &&
+      python src/feature_engineering.py &&
+      python src/train.py &&
+      python src/evaluate.py
+      "
